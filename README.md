@@ -1,4 +1,6 @@
 # open-mcp-apps
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-2nd1st-open-mcp-apps-600ff2d2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-2nd1st-open-mcp-apps-600ff2d2)
+
 
 [![CI](https://github.com/2nd1st/open-mcp-apps/actions/workflows/ci.yml/badge.svg)](https://github.com/2nd1st/open-mcp-apps/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/%402nd1st%2Fopen-mcp-apps?logo=npm&label=npm)](https://www.npmjs.com/package/@2nd1st/open-mcp-apps)
